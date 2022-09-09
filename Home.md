@@ -2,10 +2,10 @@
 
 Door middel van het voorbeeld ben ik begonnen met mijn visitekaartje. Hierbij heb ik de development lifecycle gebruikt. De development-lifecycle werd voor mij op de middelbare school geïntroduceerd. 
 
-Ik ben eerste begonnen met het **analyseren**, ik ben gaan kijken wat de mogelijkheden waren voor mijn visitekaartje. Vervolgens ben ik gaan **ontwerpen**, ik ben wat schetsen gaan maken, dit leidde tot een definitief idee. 
+Ik ben eerste begonnen met het **analyseren**, ik ben gaan kijken wat de mogelijkheden waren voor mijn visitekaartje. Tegelijkertijd ben ik al wat ontwerpen in mijn hoofd wezen schetsen, waar ik bepaalde foto's en buttons zou plaatsen. Daarna heb ik meerdere ideeen op papier gezet door te schetsen. (hier komt nog een fotot). Ik heb mijn mooiste schets gekozen en wilde dit idee uitwerken. 
 
-Ik ben gelijk begonnen met **bouwen**, dit ging wel met wat tegenslagen. Niet alles werkte zoals ik wilde, ik heb veel tijd gespendeerd op google om uit te vinden hoe ik bepaalde dingen kon oplossen. Uiteindelijk ben ik van mening dat ik er wat moois van heb kunnen maken.
+Ik heb het voorbeeld als template gebruikt en ben vanaf daar begonnen met bouwen. Ik liep gelijk tegen moeilijkheden aan, ik ben voor deze opleiding nog niet echt bezig geweest met coderen. Het was allemaal nieuw voor mij, ik heb veel vragen gesteld en veel opgezocht. Dit hielp en het ging steeds beter. Tijdens het bouwen heb ik mijn ontwerp een beetje aangepast (hier komt nog een foto). Ik vond dat er mooier uitzien, ik heb toen een nieuwe schets gemaakt en been weer verder gegaan met bouwen. 
 
-Ik heb vervolgens via Github een link gecreëerd, mijn visitekaartje was toen openbaar. Ik heb toen wat feedback gekregen, ik heb toen een paar dingen veranderd. Denk aan de kleuren, lettergrootte, etc. Hierbij is dus ook visuele hiërarchie toegepast. Ik heb bepaalde dingen in mijn visitekaartje eruit laten springen gezien die belangrijk waren. Dit heb ik gedaan door een foto op een bepaalde positie neer te zetten, en mijn naam een groter lettertype te geven. 
+De voorpagina was toen zo goed als klaar (hier komt nog een foto). Ik heb mijn visitekaartje toen online gezet via Github en heb om feedback gevraagd. Helaas werd er niet zoveel feedback gegeven, ik kreeg te horen dat het er wel goed uit zag. 
 
-Als laatst heb ik mijn visitekaartje getest. Bijna alles werkt naar behoren. Toch is mijn visitekaartje nog steeds niet helemaal af, ik moet nog enkele dingen toevoegen. Al vind ik dat nog best lastig. 
+Maar naar mijn mening is er altijd nog ruimte voor verbetering. Vanaf week 2 ga ik de development-lifecycle weer overdoen en dan het veschil bekijken van mijn visitekaartje tussen week 1 en 2. 
