@@ -1,4 +1,4 @@
-**Visitekaartje Rayan Spall**
+**Visitekaartje Rayan Spall Squad-B**
 
 Door middel van het voorbeeld ben ik begonnen met mijn visitekaartje. Hierbij heb ik de development lifecycle gebruikt. De development-lifecycle werd voor mij op de middelbare school geïntroduceerd. 
 
