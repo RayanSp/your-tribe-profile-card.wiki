@@ -3,6 +3,10 @@
 Door middel van het voorbeeld ben ik begonnen met mijn visitekaartje. Hierbij heb ik de development lifecycle gebruikt. De development-lifecycle werd voor mij op de middelbare school geïntroduceerd. 
 
 Ik ben eerste begonnen met het **analyseren**, ik ben gaan kijken wat de mogelijkheden waren voor mijn visitekaartje. Tegelijkertijd ben ik al wat ontwerpen in mijn hoofd wezen schetsen, waar ik bepaalde foto's en buttons zou plaatsen. Daarna heb ik meerdere ideeën op papier gezet door te schetsen. Ik heb mijn mooiste schets gekozen en wilde dit idee uitwerken. 
+![Foto 11-09-2022 20 59 19](https://user-images.githubusercontent.com/112861069/189544573-89460be5-b1fb-4313-86d7-27b0d0e1ee78.jpg)
+
+Uiteindelijk heb ik hier een breakdown schets van gemaakt, hier zitten 2 css selectoren en 2 css properties in. In deze schets bevindt zich ook een CSS pseudo-code;
+![Foto 11-09-2022 21 04 12](https://user-images.githubusercontent.com/112861069/189544730-3d6a7524-0480-46f0-bf40-f7d2dd9cd731.jpg)
 
 Ik heb het voorbeeld als template gebruikt en ben vanaf daar begonnen met bouwen. Ik liep gelijk tegen moeilijkheden aan, ik ben voor deze opleiding nog niet echt bezig geweest met coderen. Het was allemaal nieuw voor mij, ik heb veel vragen gesteld en veel opgezocht. Dit hielp en het ging steeds beter. Tijdens het bouwen heb ik mijn ontwerp een beetje aangepast (hier komt nog een foto). Ik vond dat er mooier uitzien, ik heb toen een nieuwe schets gemaakt en been weer verder gegaan met bouwen. 
 
